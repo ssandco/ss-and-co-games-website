@@ -1,5 +1,14 @@
 # SS & Co — Games Website
 
+**Live site: https://ssandco.github.io/ss-and-co-games-website/** — 5 free web games by SS & Co, played on Playgama. No ads, no sign-in, no download.
+
+## More from SS & Co
+
+- [Home Calculator](https://easyhomecalculator.com/) — 100 free home calculators
+- [Prayer Times](https://prayertimeslive.com/) — prayer times for 39,401 cities
+- [Verse of the Day](https://verseofthedayhub.com/) — a Bible verse every day
+- [GetHeadshotAI](https://getheadshotai.com/) — AI professional headshots from $29
+
 Free website listing Sana's 5 Playgama games. Free hosting via GitHub Pages.
 No ads, no sign-in, no download — each Play button opens the game on Playgama,
 so plays count toward Playgama's 100 qualifying plays.
