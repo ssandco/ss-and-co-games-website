@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ssandco.github.io/ss-and-co-games-website/sitemap.xml
